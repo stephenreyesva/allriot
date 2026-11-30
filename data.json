@@ -1491,10 +1491,10 @@
     {
       "id": "mx3fqunxw3z0",
       "date": "2026-11-30",
-      "timeIn": "23:30",
+      "timeIn": "23:25",
       "timeOut": "23:55",
       "description": "Customer Service",
-      "hours": "0.42"
+      "hours": "0.50"
     },
     {
       "id": "mx3gtfn3inx9",
@@ -1687,7 +1687,7 @@
       "paypalFee": 1.91,
       "phpRateOnDate": 61.09795999999999,
       "phpRateDate": "2026-11-23",
-      "status": "sent",
+      "status": "paid",
       "notes": "",
       "total": 33.559999999999995
     }
