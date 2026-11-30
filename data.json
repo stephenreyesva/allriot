@@ -1495,6 +1495,14 @@
       "timeOut": "23:55",
       "description": "Customer Service",
       "hours": "0.42"
+    },
+    {
+      "id": "mx3gtfn3inx9",
+      "date": "2026-12-01",
+      "timeIn": "00:00",
+      "timeOut": "01:05",
+      "description": "Sorting through the orders to identify which ones are missing tracking numbers.",
+      "hours": "1.08"
     }
   ],
   "invoices": [
