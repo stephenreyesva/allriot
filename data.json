@@ -1479,6 +1479,22 @@
       "timeOut": "17:25",
       "description": "Customer Support and Order processing",
       "hours": "1.08"
+    },
+    {
+      "id": "mx3fpwd6cadh",
+      "date": "2026-11-30",
+      "timeIn": "16:20",
+      "timeOut": "17:25",
+      "description": "Customer Support and order processing (EU Label and Poster)",
+      "hours": "1.08"
+    },
+    {
+      "id": "mx3fqunxw3z0",
+      "date": "2026-11-30",
+      "timeIn": "23:30",
+      "timeOut": "23:55",
+      "description": "Customer Service",
+      "hours": "0.42"
     }
   ],
   "invoices": [
