@@ -1511,6 +1511,14 @@
       "timeOut": "17:20",
       "description": "Order processing ",
       "hours": "0.33"
+    },
+    {
+      "id": "mx5u5997fhzw",
+      "date": "2026-12-02",
+      "timeIn": "16:00",
+      "timeOut": "16:35",
+      "description": "Customer support",
+      "hours": "0.58"
     }
   ],
   "invoices": [
