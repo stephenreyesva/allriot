@@ -1527,6 +1527,14 @@
       "timeOut": "17:35",
       "description": "Order processing and customer support",
       "hours": "0.92"
+    },
+    {
+      "id": "mx8qd43g8uy8",
+      "date": "2026-12-04",
+      "timeIn": "16:30",
+      "timeOut": "17:00",
+      "description": "Order Processing and Customer Support",
+      "hours": "0.50"
     }
   ],
   "invoices": [
