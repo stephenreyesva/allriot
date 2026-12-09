@@ -1559,6 +1559,14 @@
       "timeOut": "17:45",
       "description": "Customer support and Order processing (with SPARK)",
       "hours": "1.17"
+    },
+    {
+      "id": "mxfuyvf3g2p4",
+      "date": "2026-12-09",
+      "timeIn": "16:20",
+      "timeOut": "17:10",
+      "description": "Customer Support and Order processing (with Spark and EU Shipping Label)",
+      "hours": "0.83"
     }
   ],
   "invoices": [
