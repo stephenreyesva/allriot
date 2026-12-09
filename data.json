@@ -1754,6 +1754,20 @@
       "status": "paid",
       "notes": "",
       "total": 33.559999999999995
+    },
+    {
+      "id": "mxgcxcxzvztv",
+      "number": "INV-014",
+      "label": "November 16–30, 2026",
+      "invoiceDate": "2026-12-09",
+      "hours": 8.74,
+      "subtotal": 43.7,
+      "paypalFee": 2.46,
+      "phpRateOnDate": 61.356080000000006,
+      "phpRateDate": "2026-12-09",
+      "status": "sent",
+      "notes": "",
+      "total": 46.160000000000004
     }
   ]
 }
