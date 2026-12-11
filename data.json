@@ -1773,7 +1773,7 @@
       "paypalFee": 2.46,
       "phpRateOnDate": 61.356080000000006,
       "phpRateDate": "2026-12-09",
-      "status": "sent",
+      "status": "paid",
       "notes": "",
       "total": 46.160000000000004
     }
