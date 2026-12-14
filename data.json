@@ -1591,6 +1591,14 @@
       "timeOut": "17:15",
       "description": "Customer support and EU Shipping Label",
       "hours": "0.75"
+    },
+    {
+      "id": "mxn4dx6pxz2r",
+      "date": "2026-12-14",
+      "timeIn": "18:15",
+      "timeOut": "19:15",
+      "description": "Order Processing (Manually)",
+      "hours": "1.00"
     }
   ],
   "invoices": [
