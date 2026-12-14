@@ -1583,6 +1583,14 @@
       "timeOut": "17:50",
       "description": "Customer Support and Order Processing (Tracking number to Website )",
       "hours": "1.25"
+    },
+    {
+      "id": "mxn0n9b8a6kd",
+      "date": "2026-12-14",
+      "timeIn": "16:30",
+      "timeOut": "17:15",
+      "description": "Customer support and EU Shipping Label",
+      "hours": "0.75"
     }
   ],
   "invoices": [
