@@ -1631,6 +1631,14 @@
       "timeOut": "00:15",
       "description": "Customer Support",
       "hours": "0.25"
+    },
+    {
+      "id": "mxran4m6ak24",
+      "date": "2026-12-17",
+      "timeIn": "16:25",
+      "timeOut": "17:10",
+      "description": "customer support and order processing (w/ posters and spark)",
+      "hours": "0.75"
     }
   ],
   "invoices": [
