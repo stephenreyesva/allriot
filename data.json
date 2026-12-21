@@ -1647,6 +1647,14 @@
       "timeOut": "18:00",
       "description": "Order Processing and Customer support, updating SKU",
       "hours": "1.00"
+    },
+    {
+      "id": "mxx0451ht6ni",
+      "date": "2026-12-21",
+      "timeIn": "16:10",
+      "timeOut": "17:20",
+      "description": "customer support and order processing",
+      "hours": "1.17"
     }
   ],
   "invoices": [
@@ -1848,6 +1856,20 @@
       "status": "paid",
       "notes": "",
       "total": 46.160000000000004
+    },
+    {
+      "id": "mxx2k46ltnhs",
+      "number": "INV-015",
+      "label": "December 1–15, 2026",
+      "invoiceDate": "2026-12-21",
+      "hours": 12.42,
+      "subtotal": 62.1,
+      "paypalFee": 3.28,
+      "phpRateOnDate": 61.327400000000004,
+      "phpRateDate": "2026-12-21",
+      "status": "sent",
+      "notes": "",
+      "total": 65.38
     }
   ]
 }
