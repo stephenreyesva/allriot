@@ -1671,6 +1671,22 @@
       "timeOut": "17:00",
       "description": "Order processing (w/ Poster) and Customer support",
       "hours": "0.75"
+    },
+    {
+      "id": "my2tvbd3pjnc",
+      "date": "2026-12-24",
+      "timeIn": "16:15",
+      "timeOut": "17:00",
+      "description": "Customer Support and Order processing",
+      "hours": "0.75"
+    },
+    {
+      "id": "my2tw0nada2l",
+      "date": "2026-12-25",
+      "timeIn": "18:00",
+      "timeOut": "19:00",
+      "description": "Customer Support and Order processing",
+      "hours": "1.00"
     }
   ],
   "invoices": [
