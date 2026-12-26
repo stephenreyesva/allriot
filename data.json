@@ -1668,17 +1668,17 @@
       "id": "mxzuyu5fldrn",
       "date": "2026-12-23",
       "timeIn": "16:15",
-      "timeOut": "17:00",
+      "timeOut": "17:15",
       "description": "Order processing (w/ Poster) and Customer support",
-      "hours": "0.75"
+      "hours": "1.00"
     },
     {
       "id": "my2tvbd3pjnc",
       "date": "2026-12-24",
       "timeIn": "16:15",
-      "timeOut": "17:00",
+      "timeOut": "17:15",
       "description": "Customer Support and Order processing",
-      "hours": "0.75"
+      "hours": "1.00"
     },
     {
       "id": "my2tw0nada2l",
