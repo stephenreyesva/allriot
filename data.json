@@ -1687,6 +1687,14 @@
       "timeOut": "19:00",
       "description": "Customer Support and Order processing",
       "hours": "1.00"
+    },
+    {
+      "id": "my70kpebrym2",
+      "date": "2026-12-28",
+      "timeIn": "16:20",
+      "timeOut": "17:00",
+      "description": "Customer Support and Order Processing",
+      "hours": "0.67"
     }
   ],
   "invoices": [
@@ -1899,7 +1907,7 @@
       "paypalFee": 3.28,
       "phpRateOnDate": 61.327400000000004,
       "phpRateDate": "2026-12-21",
-      "status": "sent",
+      "status": "paid",
       "notes": "",
       "total": 65.38
     }
