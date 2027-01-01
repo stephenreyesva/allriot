@@ -1660,9 +1660,9 @@
       "id": "mxyfpcp3xkwq",
       "date": "2026-12-22",
       "timeIn": "16:20",
-      "timeOut": "16:55",
+      "timeOut": "17:05",
       "description": "Customer support and No Orders",
-      "hours": "0.58"
+      "hours": "0.75"
     },
     {
       "id": "mxzuyu5fldrn",
@@ -1708,9 +1708,9 @@
       "id": "myafchh37h7n",
       "date": "2026-12-30",
       "timeIn": "22:35",
-      "timeOut": "23:10",
+      "timeOut": "23:20",
       "description": "Customer Support and order processing",
-      "hours": "0.58"
+      "hours": "0.75"
     }
   ],
   "invoices": [
